@@ -20,9 +20,10 @@ IC1 - 0x20<br />
 IC2 - 0x24
 
 ### Check I2C address
-`i2cdetect -y 1`
 
-The above command will show you the addresses of all I2C devices connected to the Pi
+To check the addresses of all attached I2C devices, simple run:
+
+`i2cdetect -y 1`
 
 ## External Power
 
