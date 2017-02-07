@@ -32,6 +32,8 @@ led.py gives you a basic example of how to use the MCP23017 pins as outputs.
 
 switch_led.py shows you how to use them ICs as both inputs and outputs, it also makes use of both MCP23017 ICs
 
+multi_switch_led.py is an extended example of the switch_led.py, it uses multiple inputs and outputs
+
 `git clone git://github.com/modmypi/MCP23017_HAT.git`<br />
 `cd MCP23017_HAT`<br />
 `sudo python led.py`<br />
