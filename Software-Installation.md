@@ -4,7 +4,7 @@ Software installation is nice and easy to, simply follow these steps and you'll 
 
 ### Make sure your Pi is up-to-date
 
-`sudo apt-get update`
-`sudo apt-get upgrade`
-`sudo rpi-update`
+`sudo apt-get update`<br />
+`sudo apt-get upgrade`<br />
+`sudo rpi-update`<br />
 `sudo reboot`
