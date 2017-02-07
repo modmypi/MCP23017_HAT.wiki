@@ -18,3 +18,16 @@ From the menu select "5 Interfacing Options"
 Then select "P5 I2C"
 
 Select "Yes" to enable.
+
+### Install WiringPi Python
+
+`sudo apt-get install python-dev python-pip`<br />
+`sudo pip install wiringpi`
+
+### Download Example Code
+
+With all the software installed you are ready to go! If you need a little helping hand to get you started, you can download the sample code from the repo to get a feel of how things work. There are two example scripts "led.py" and "switch_led.py" 
+
+led.py gives you a basic example of how to use the MCP23017 pins as outputs.
+
+switch_led.py shows you how to use them ICs as both inputs and outputs, it also makes use of both MCP23017 ICs
