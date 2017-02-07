@@ -19,6 +19,10 @@ On the board you will see two sections "IC1 ADR JMP" and "IC2 ADR JMP" with 3 se
 IC1 - 0x20<br />
 IC2 - 0x24
 
+### Check I2C address
+`i2cdetect -y 1`
+
+The above command will show you the addresses of all I2C devices connected to the Pi
 
 ## External Power
 
