@@ -8,3 +8,13 @@ Software installation is nice and easy to, simply follow these steps and you'll 
 `sudo apt-get upgrade`<br />
 `sudo rpi-update`<br />
 `sudo reboot`
+
+### Enable I2C
+
+`sudo raspi-config`
+
+From the menu select "5 Interfacing Options"
+
+Then select "P5 I2C"
+
+Select "Yes" to enable.
