@@ -2,14 +2,14 @@
 
 Software installation is nice and easy to, simply follow these steps and you'll be ready to start coding in no time at all!
 
-### Make sure your Pi is up-to-date
+## Make sure your Pi is up-to-date
 
 `sudo apt-get update`<br />
 `sudo apt-get upgrade`<br />
 `sudo rpi-update`<br />
 `sudo reboot`
 
-### Enable I2C
+## Enable I2C
 
 `sudo raspi-config`
 
@@ -19,12 +19,12 @@ Then select "P5 I2C"
 
 Select "Yes" to enable.
 
-### Install WiringPi Python
+## Install WiringPi Python
 
 `sudo apt-get install python-dev python-pip`<br />
 `sudo pip install wiringpi`
 
-### Download Example Code
+## Download Example Code
 
 With all the software installed you are ready to go! If you need a little helping hand to get you started, you can download the sample code from the repo to get a feel of how things work. There are two example scripts "led.py" and "switch_led.py" 
 
