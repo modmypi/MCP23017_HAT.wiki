@@ -15,6 +15,11 @@ Every device you have connected via I2C must have its own unique address. This H
 
 On the board you will see two sections "IC1 ADR JMP" and "IC2 ADR JMP" with 3 sets of jumper pins. You must make sure that the jumper configurations are different for each IC. The HAT comes with the jumpers pre-configured so you don't need to change these, unless you have an address conflict with another device (or if you are stacking two of the MCP23017 HATs). Simply remove/add the jumpers to the various pins to change the address.
 
+### Default I2C Addresses
+IC1 - 0x20
+IC2 - 0x24
+
+
 ## External Power
 
 The HAT comes with a 2 pin terminal connector which can be soldered to the board allowing you to power the ICs seperatly to the Pi. If you wish to do this, it's recommended to remove the "PWR JUMPER" jumper, disconnecting the external power to the Pi.
