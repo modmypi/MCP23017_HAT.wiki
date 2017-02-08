@@ -4,6 +4,10 @@ Installing the HAT is super easy!
 
 First you need to insert the included 40 pin header into the 40 pin socket. The header should be inserted from the underside of the board, so that the pins are sticking through and visible on top of the board.
 
+![](https://www.modmypi.com/image/data/tutorials/mcp23017-hat/DSC_0976.jpg)
+
+![](https://www.modmypi.com/image/data/tutorials/mcp23017-hat/DSC_0977.jpg)
+
 Once that's done all that you need to do is plug it onto the Raspberry Pi!
 
 
